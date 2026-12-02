@@ -1,18 +1,20 @@
 <h1 align="center">Hi 👋 I'm Jonathan</h1>
 
 ## 💫 About Me:
-- 🎓 I'm a junior pursuing a B.S. in Information Systems and Computer Science at Carnegie Mellon University (May 2027 grad)! <br/>
-- 🧑🏻‍🏫 Currently, I'm teaching 15-213/513 (Introduction to Computer Systems) to both undergraduate and graduate students. I previously taught 17-313 (Foundations of Software Engineering) last spring! In high school, I taught data structures & algorithms, along with Java Object-Oriented Programming at the Ohio State University. <br/>
+- 🎓 I'm a senior pursuing a B.S. in Information Systems and Computer Science at Carnegie Mellon University (May 2027 grad)! <br/>
+- 🧑🏻‍🏫 Previously, I taught 15-213/513 (Introduction to Computer Systems) and 17-313 (Foundations of Software Engineering)! In high school, I taught data structures & algorithms, along with Java Object-Oriented Programming at the Ohio State University. <br/>
 
 
 ## 🚀 What I'm Up To:
-- 🛢️ Building a RDBMS (Query Optimizer, B+ Tree Index, ARC Buffer Pool Manager) in C++
-- 🦀 Self-learning Rust :)
+- 🎄 Advent of Code
+- 📚 Reading various books
+- 📱 Building various apps
 
 ## 👨🏻‍💼 Experience:
-- ⚙️ Incoming Software Developer Engineer Intern @ Amazon Web Services (Fall 2026)
-- ∞ Incoming Software Engineer Intern @ Meta (Summer 2026)
-- 🏛️ Software Engineer Intern @ Wells Fargo NYC (Summer 2025).
+- 📸 Software Engineer @ Meta (May 2027 start)
+- ⚙️ Software Developer Engineer Intern @ Amazon Web Services (Fall 2026)
+- ∞ Software Engineer Intern @ Meta (Summer 2026)
+- 🏛️ Software Engineer Intern @ Wells Fargo (Summer 2025).
 - 👼 Software Engineer @ Angel Trading Co. (Spring + Summer 2024).
 - 🤖 Software Engineer Intern @ Johnson & Johnson (Summer 2023).<br>
 
